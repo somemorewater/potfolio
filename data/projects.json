@@ -89,6 +89,36 @@
       ]
     },
     {
+      "id": 25,
+      "title": "Touchline",
+      "description": "A football competition management platform for U25 leagues, bringing team and player registrations, fixtures, live match updates, lineups, standings, officials, disciplinary cases, disputes, announcements, and notifications into one role-based system.",
+      "category": "web",
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Fastify",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "WebSockets"
+      ],
+      "image": "./assets/img/touchline.webp",
+      "liveUrl": "https://touchline.somemorewater.name.ng",
+      "githubUrl": "https://github.com/somemorewater/touchline",
+      "featured": false,
+      "status": "live",
+      "stats": [
+        {
+          "icon": "trophy",
+          "label": "League Management"
+        },
+        {
+          "icon": "radio",
+          "label": "Live Match Updates"
+        }
+      ]
+    },
+    {
       "id": 3,
       "title": "Penny Wise",
       "description": "A personal finance application for tracking income and expenses, organizing transactions, and visualizing spending patterns. I built the complete application flow, from the data model and REST API to the frontend experience and financial summaries.",
