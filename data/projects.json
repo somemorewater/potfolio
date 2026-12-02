@@ -91,7 +91,7 @@
     {
       "id": 25,
       "title": "Touchline",
-      "description": "A football competition management platform for U25 leagues, bringing team and player registrations, fixtures, live match updates, lineups, standings, officials, disciplinary cases, disputes, announcements, and notifications into one role-based system.",
+      "description": "A football competition management platform, bringing team and player registrations, fixtures, live match updates, lineups, standings, officials, disciplinary cases, disputes, announcements, and notifications into one role-based system.",
       "category": "web",
       "tags": [
         "Next.js",
